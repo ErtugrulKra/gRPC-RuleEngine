@@ -1,0 +1,18 @@
+syntax = "proto3";
+package ruleengine;
+
+service RuleEngineService {
+  rpc Evaluate (UserRequest) returns (RuleResponse);
+}
+
+message UserRequest {
+  int32 age = 1;
+  string membership = 2;
+  string region = 3;
+  double base_price = 4;
+}
+
+message RuleResponse {
+  string message = 1;
+  double final_price = 2;
+}

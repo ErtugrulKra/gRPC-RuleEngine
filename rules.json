@@ -1,0 +1,22 @@
+[
+  {
+    "condition": "membership == 'gold' and age > 18",
+    "action": "base_price * 0.80",
+    "message": "Gold adult member"
+  },
+  {
+    "condition": "membership == 'gold' and age <= 18",
+    "action": "base_price * 0.85",
+    "message": "Gold young member"
+  },
+  {
+    "condition": "membership == 'silver' and region == 'EU'",
+    "action": "base_price * 0.95",
+    "message": "Silver EU member"
+  },
+  {
+    "condition": "True",
+    "action": "base_price",
+    "message": "Regular member"
+  }
+]
